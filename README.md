@@ -42,9 +42,6 @@ Open `index.html` in your browser to start playing.
 
 No additional dependencies or installation are required.
 
-## Game Flowchart
-
-![Pig Game Flowchart](src/pig-game-flowchart.png)
 
 ## What I Learned
 
